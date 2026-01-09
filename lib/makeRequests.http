@@ -1,0 +1,24 @@
+@URL =  https://qqbh84grzc.execute-api.ap-southeast-1.amazonaws.com/
+
+### Create a user
+POST {{URL}}/users
+Content-Type: application/json
+
+{
+    "name": "Van Huynh"
+}
+
+### Get a user
+GET {{URL}}/users/1
+
+### Update a user
+PUT {{URL}}/users/1
+Content-Type: application/json
+
+{
+    "name": "Huy Huynh",
+    "email": "coding@addict.com"
+}
+
+### Delete a user
+DELETE {{URL}}/users/1
